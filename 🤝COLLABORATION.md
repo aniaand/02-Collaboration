@@ -69,7 +69,7 @@ Please work in pairs, each on your own computer.)
 
 <div class="student-entry">
 
-Paste the link to your shared repository here. Make sure it is public, so I can open it.
+https://github.com/aniaand/02-Collaboration.git
 
 
 
