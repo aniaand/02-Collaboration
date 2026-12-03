@@ -2,6 +2,8 @@
 
 <h2>By Frida and Anna</h2>
 
+<h3>Anna and Frida</h3>
+
 Clean Code Project
 
 
