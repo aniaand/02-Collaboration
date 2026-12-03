@@ -1,5 +1,7 @@
 <h1>🤝COLLABORATION</h1>
 
+by Frida & Anna
+
 
 ## 1. Pair Coding in Zed
 
