@@ -69,8 +69,7 @@ Please work in pairs, each on your own computer.)
 
 <div class="student-entry">
 
-https://github.com/aniaand/02-Collaboration.git
-
+https://github.com/aniaand/02-Collaboration
 
 
 </div><br>
