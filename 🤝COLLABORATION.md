@@ -2,6 +2,8 @@
 
 <h2>By Frida and Anna</h2>
 
+Clean Code Project
+
 
 ## 1. Pair Coding in Zed
 
